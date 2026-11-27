@@ -61,7 +61,7 @@
 
 ### 下载
 
-在仓库的 [Releases 页面](https://github.com/yourname/desktop-window/releases) 下载以下任一文件（发布前请把地址中的 `yourname/desktop-window` 替换为你的仓库路径）：
+在仓库的 [Releases 页面](https://github.com/Robin-soulmate/desktop-window/releases) 下载以下任一文件：
 
 | 文件 | 说明 |
 |---|---|
