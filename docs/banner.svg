@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="桌面之窗 banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF4FF"/>
+      <stop offset="55%" stop-color="#F6F2FF"/>
+      <stop offset="100%" stop-color="#EAF8F7"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#DDE9FF" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C7DFF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#3B4A6B" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <circle cx="1050" cy="60" r="90" fill="#7DD3FC" opacity="0.18"/>
+  <circle cx="1120" cy="260" r="120" fill="#C4B5FD" opacity="0.16"/>
+
+  <g filter="url(#shadow)">
+    <rect x="760" y="52" width="360" height="216" rx="22" fill="url(#panel)" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="760" y="52" width="96" height="216" rx="22" fill="url(#accent)" opacity="0.92"/>
+    <circle cx="808" cy="92" r="16" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="784" y="128" width="48" height="8" rx="4" fill="#FFFFFF" opacity="0.72"/>
+    <rect x="784" y="148" width="36" height="8" rx="4" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="884" y="84" width="196" height="14" rx="7" fill="#9BB4DD"/>
+    <rect x="884" y="112" width="132" height="10" rx="5" fill="#C3D2E8"/>
+    <rect x="884" y="146" width="204" height="72" rx="14" fill="#FFFFFF" opacity="0.78"/>
+    <circle cx="912" cy="182" r="16" fill="#60A5FA" opacity="0.8"/>
+    <circle cx="958" cy="182" r="16" fill="#A78BFA" opacity="0.8"/>
+    <circle cx="1004" cy="182" r="16" fill="#34D399" opacity="0.8"/>
+    <rect x="884" y="236" width="160" height="10" rx="5" fill="#B7C9E4"/>
+  </g>
+
+  <text x="72" y="132" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="62" font-weight="700" fill="#1F2D3D">桌面之窗</text>
+  <text x="76" y="174" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#4C7DFF">DesktopWindow · 1.17.0</text>
+  <text x="76" y="220" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="22" fill="#52627A">桌面快捷面板 · 硬件监控 · 音乐与最近文件</text>
+  <text x="76" y="256" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="22" fill="#52627A">内置任务栏与开始菜单美化，无需安装 Windhawk</text>
+
+  <rect x="72" y="282" width="330" height="6" rx="3" fill="url(#accent)"/>
+</svg>
