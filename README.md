@@ -465,11 +465,4 @@ DesktopWindow/
 
 如果你是原始工程作者，或希望改用其他许可证，请在替换 / 清理 GPL 组件后调整根目录 `LICENSE`。
 
----
-
-## 截图与发布
-
-- 横幅：`docs/banner.svg`
-- 截图：`docs/screenshots/`（已裁切 / 遮盖设备名与个人文件信息）
-- 截图采集与替换说明：[docs/screenshots/README.md](docs/screenshots/README.md)
-- GitHub 发布清单：[docs/release-checklist.md](docs/release-checklist.md)
+---
