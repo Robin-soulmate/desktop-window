@@ -440,9 +440,7 @@ DesktopWindow/
 
 ---
 
-## 已知限制
-
-- `src/SideDrawer/All.cs` 为反编译恢复源码，非原始工程文件；欢迎基于当前行为继续整理与重构。
+## 已知限制
 - 任务栏 Dock 动画 Mod 为 Beta 版本，仅 Windows 11 推荐，图标可能被裁切或放大模糊，建议最大缩放不超过 130%，且不支持 StartAllBack。
 - 显卡温度仅支持 NVIDIA；AMD / Intel 无温度显示。
 - `opacityLevel`、`rainEffect`、`hideTagged` 目前只存在于配置文件中，设置菜单没有对应开关。
